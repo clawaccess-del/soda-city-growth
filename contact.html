@@ -83,8 +83,8 @@
         <div class="feature-card contact-card">
           <p class="eyebrow">Quick contact form</p>
           <h2>Send the basics.</h2>
-          <p>This form captures your details, including email, and opens a text draft to our contact number so the message is ready to send fast on mobile. It is also a clean way to ask about the website, local SEO, Google Business Profile management, monthly posts, citation work, or ads before we talk live.</p>
-          <form class="contact-form" id="lead-form" data-sms-target="+18036024458">
+          <p>Tell us what you need and where to reach you.</p>
+          <form class="contact-form" id="lead-form" method="post" action="https://civicfieldsystems.com/api/website-inquiry/">
             <div class="field-grid two-col">
               <label class="field">
                 <span>Name</span>
@@ -92,7 +92,7 @@
               </label>
               <label class="field">
                 <span>Phone</span>
-                <input type="tel" name="phone" required autocomplete="tel" />
+                <input type="tel" name="phone" autocomplete="tel" />
               </label>
             </div>
             <div class="field-grid two-col">
@@ -117,13 +117,13 @@
             </label>
             <label class="field">
               <span>Project notes</span>
-              <textarea name="message" rows="6" placeholder="Tell us what feels off right now, what you want to fix, or what kind of leads you want more of."></textarea>
+              <textarea name="message" rows="6" placeholder="Tell us what feels off right now, what you want to fix, or what kind of leads you want more of."></textarea><input type="hidden" name="fax_number" value="">
             </label>
             <div class="form-actions">
-              <button class="button" type="submit">Open text draft</button>
+              <button class="button" type="submit">Send inquiry</button>
               <a class="button secondary" href="tel:+18036024458">Or just call now</a>
             </div>
-            <p class="form-note" id="form-note">You can also call or text directly at <a href="tel:+18036024458">(803) 602-4458</a>.</p>
+            <p class="form-note" id="form-note" role="status" aria-live="polite">We will use these details to follow up.</p>
           </form>
         </div>
 
