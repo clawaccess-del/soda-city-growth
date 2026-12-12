@@ -872,3 +872,5 @@ body .buyer-note{background:#fff;color:#142235;padding:clamp(35px,5vw,70px) 0;bo
 .buyer-next a:focus-visible{outline:3px solid #ad6626;outline-offset:3px}
 @media(max-width:820px){.buyer-note .buyer-inner{grid-template-columns:1fr;gap:26px}.buyer-next{padding:0;border:none}.buyer-next nav{display:flex;flex-wrap:wrap;gap:0 22px}body .hero h1,body .page-hero h1{font-size:clamp(2rem,7.8vw,3rem)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.soda-terms{display:flex;gap:5px 14px;flex-wrap:wrap;line-height:1.55;font-size:.99rem;color:inherit;margin:18px 0}.soda-terms a{color:inherit;text-decoration:underline;text-underline-offset:4px;font-weight:700}#monthly-plan{scroll-margin-top:100px}
